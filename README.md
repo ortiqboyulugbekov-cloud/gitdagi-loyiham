@@ -1,0 +1,1 @@
+# gitdagi-loyiham
